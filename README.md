@@ -30,7 +30,7 @@ Software Dev Engineer / Backend Engineer / AI agent Engineer  | Open to full-tim
 
 ## Resume
 
-📁Please see my resume [here](</src/Tong%20Jia's%20resume.pdf>)
+📁Please see my resume [here](</src/Tong Jia's Resume.pdf>)
 
 ## 🔗 Connect / 📫 How to reach me:
 
